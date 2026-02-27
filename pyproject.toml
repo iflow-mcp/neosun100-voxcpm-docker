@@ -3,7 +3,7 @@ requires = ["setuptools>=64", "wheel", "setuptools_scm>=8"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "voxcpm"
+name = "iflow-mcp_neosun100-voxcpm"
 dynamic = ["version"]
 description = "VoxCPM: Tokenizer-Free TTS for Context-Aware Speech Generation and True-to-Life Voice Cloning"
 readme = "README.md"
@@ -44,7 +44,8 @@ dependencies = [
     "funasr",
     "spaces",
     "argbind",
-    "safetensors"
+    "safetensors",
+    "fastmcp>=0.1.0"
 
 ]
 
